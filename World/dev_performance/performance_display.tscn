@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://iyql1y8asws2"]
+
+[ext_resource type="Script" uid="uid://bq1hbbg003jue" path="res://World/dev_performance/performance_display.gd" id="1_2wxnn"]
+
+[node name="performance display" type="CanvasLayer"]
+script = ExtResource("1_2wxnn")
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0

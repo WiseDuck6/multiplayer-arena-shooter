@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bkayyvqqf6rpw"]
+
+[ext_resource type="Script" uid="uid://n8l17fg8ivlu" path="res://Ghost/ghost.gd" id="1_sdx2j"]
+
+[node name="Ghost" type="Sprite2D"]
+modulate = Color(0.7294118, 1, 1, 1)
+script = ExtResource("1_sdx2j")

@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://3xbtoo8d1vie"]
+
+[ext_resource type="Texture2D" uid="uid://b1knll63l7kll" path="res://assets/All_Fire_Bullet_Pixel_16x16.png" id="1_2dao8"]
+[ext_resource type="Script" uid="uid://dpgs484s76bll" path="res://Bullet/bullet.gd" id="1_4qwpv"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_q2i8x"]
+radius = 22.519886
+
+[node name="Bullet" type="Area2D"]
+script = ExtResource("1_4qwpv")
+
+[node name="Sprite" type="Node2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(6, -0.25000012)
+rotation = -3.0543263
+scale = Vector2(0.5, 0.5)
+skew = 1.3962635
+shape = SubResource("CircleShape2D_q2i8x")
+
+[node name="AllFireBulletPixel16x16" type="Sprite2D" parent="."]
+texture = ExtResource("1_2dao8")
+region_enabled = true
+region_rect = Rect2(352.4716, 273.5, 53.52841, 13.4175415)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
